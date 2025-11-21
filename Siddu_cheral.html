@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Siddarameshwar Cheral | Mechanical Engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Siddarameshwar Cheral - Mechanical Engineering student specializing in design, simulation, vehicle dynamics and prototyping."
+  />
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --bg-alt: #ffffff;
+      --border: #e0e0e5;
+      --border-soft: #ededf2;
+      --text: #222222;
+      --text-muted: #666a73;
+      --accent: #1f4f8b;
+      --accent-soft: #e4eef9;
+      --accent-strong: #12345a;
+      --radius: 10px;
+      --max-width: 980px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Header / Nav */
+
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 0;
+    }
+
+    .nav-left {
+      font-weight: 600;
+      font-size: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+
+    .nav-left span {
+      font-size: 0.78rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.2rem;
+      font-size: 0.86rem;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-strong);
+      text-decoration: none;
+    }
+
+    .nav-right a {
+      font-size: 0.82rem;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      color: var(--accent-strong);
+      background: #ffffff;
+      text-decoration: none;
+    }
+
+    .nav-right a:hover {
+      background: var(--accent-soft);
+    }
+
+    main {
+      flex: 1;
+    }
+
+    section {
+      padding: 1.8rem 0;
+    }
+
+    /* Hero */
+
+    .hero {
+      padding-top: 2.1rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.1fr);
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 3vw, 2.4rem);
+      line-height: 1.2;
+      margin-bottom: 0.8rem;
+      color: var(--accent-strong);
+    }
+
+    .hero-subtitle {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 1rem;
+    }
+
+    .hero-subtitle strong {
+      color: var(--text);
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-muted);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      font-size: 0.86rem;
+      padding: 0.45rem 1.1rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-strong);
+      border-color: var(--accent-strong);
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--accent-strong);
+      border-color: var(--accent);
+    }
+
+    .btn-secondary:hover {
+      background: var(--accent-soft);
+      text-decoration: none;
+    }
+
+    .hero-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hero-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 1rem 1rem 0.9rem;
+      font-size: 0.86rem;
+    }
+
+    .hero-card-title {
+      font-weight: 600;
+      margin-bottom: 0.1rem;
+    }
+
+    .hero-card-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-metrics {
+      display: grid;
+      gap: 0.35rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-metrics div {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .hero-metrics span:first-child {
+      color: var(--text-muted);
+    }
+
+    /* Section headings */
+
+    .section-header {
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+      color: var(--accent-strong);
+    }
+
+    .section-subtitle {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.1fr);
+      gap: 1.6rem;
+    }
+
+    .about-text {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    .about-highlights {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .about-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 0.6rem 0.6rem;
+      font-size: 0.8rem;
+    }
+
+    .about-card-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.12rem;
+    }
+
+    .about-meta {
+      display: grid;
+      gap: 0.55rem;
+      font-size: 0.84rem;
+    }
+
+    .about-meta-row {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px dashed var(--border);
+      padding: 0.55rem 0.7rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.8rem;
+    }
+
+    .about-meta-row span:last-child {
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    /* Education */
+
+    .edu-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .edu-table th,
+    .edu-table td {
+      padding: 0.55rem 0.6rem;
+      border-bottom: 1px solid var(--border-soft);
+      text-align: left;
+    }
+
+    .edu-table th {
+      background: #fafafa;
+      font-weight: 600;
+      font-size: 0.83rem;
+    }
+
+    .edu-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Skills */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .skills-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 0.8rem 0.85rem;
+      font-size: 0.85rem;
+    }
+
+    .skills-card h3 {
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .chip {
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    /* Projects */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.1fr);
+      gap: 1rem;
+    }
+
+    .project-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 0.85rem 0.9rem;
+      font-size: 0.86rem;
+      display: grid;
+      gap: 0.4rem;
+    }
+
+    .project-title-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      align-items: baseline;
+    }
+
+    .project-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+    }
+
+    .project-badge {
+      font-size: 0.75rem;
+      padding: 0.16rem 0.5rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      border: 1px solid var(--accent);
+      white-space: nowrap;
+    }
+
+    .project-body {
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .project-list {
+      margin-left: 1.05rem;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    .project-list li {
+      margin-bottom: 0.18rem;
+    }
+
+    .project-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.3rem;
+    }
+
+    .badge {
+      padding: 0.22rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+    }
+
+    /* Downloads & Gallery */
+
+    .download-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 0.9rem 0.9rem;
+      font-size: 0.86rem;
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .download-list {
+      list-style: none;
+      padding-left: 0;
+      font-size: 0.86rem;
+    }
+
+    .download-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    .download-list span {
+      font-weight: 500;
+      margin-right: 0.3rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.6rem;
+      margin-top: 0.6rem;
+    }
+
+    .gallery-placeholder {
+      background: #f9f9fb;
+      border-radius: var(--radius);
+      border: 1px dashed var(--border);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      padding: 1.4rem 0.6rem;
+      text-align: center;
+    }
+
+    /* Certifications & Interests */
+
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 1rem;
+    }
+
+    .list-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 0.8rem 0.9rem;
+      font-size: 0.86rem;
+    }
+
+    .list-card ul {
+      padding-left: 1.05rem;
+      margin-top: 0.25rem;
+    }
+
+    .list-card li {
+      margin-bottom: 0.22rem;
+    }
+
+    .list-title {
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    /* Contact */
+
+    .contact-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 0.9rem 0.9rem;
+      font-size: 0.86rem;
+      display: grid;
+      gap: 0.4rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .contact-label {
+      width: 90px;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+      margin-top: 1.8rem;
+    }
+
+    .footer-inner {
+      padding: 0.8rem 0;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .projects-grid,
+      .two-col {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero {
+        padding-top: 1.7rem;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .about-highlights {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .skills-grid,
+      .gallery-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER -->
+    <header>
+      <div class="container">
+        <nav class="nav">
+          <div class="nav-left">
+            <div>Siddarameshwar Cheral</div>
+            <span>Mechanical Engineering · Design & Simulation</span>
+          </div>
+          <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#downloads">Downloads</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="nav-right">
+            <a href="#contact">Get in touch</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <h1 class="hero-title">
+              Mechanical Engineering · Design, Simulation & Prototyping
+            </h1>
+            <p class="hero-subtitle">
+              I’m <strong>Siddarameshwar Cheral</strong>, a Mechanical Engineering student from
+              B. V. Raju Institute of Technology, focusing on
+              <strong
+                >CAD, FEA, vehicle dynamics and 3D-printed structures</strong
+              >. I enjoy turning ideas into practical designs and validating them
+              through simulation and testing.
+            </p>
+
+            <div class="hero-tags">
+              <span class="tag">SAE E-BAJA · Suspension</span>
+              <span class="tag">Vehicle Dynamic Simulation</span>
+              <span class="tag">CAD & FEA</span>
+              <span class="tag">3D Printing · Drone Frame</span>
+            </div>
+
+            <div class="hero-actions">
+              <!-- Option B: open PDF in browser -->
+              <a
+                class="btn-primary"
+                href="/mnt/data/22211A0349_SIDDARAMESHWAR_CHERAL.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                View Resume (PDF)
+              </a>
+              <a
+                class="btn-secondary"
+                href="mailto:cheralsiddarameshwar@gmail.com"
+              >
+                Email Me
+              </a>
+              <a
+                class="btn-secondary"
+                href="https://www.linkedin.com/in/siddarameshwar-cheral"
+                target="_blank"
+                rel="noopener"
+              >
+                View LinkedIn
+              </a>
+            </div>
+
+            <p class="hero-note">
+              Looking for opportunities in core Mechanical Engineering, especially
+              in design, CAE, vehicle dynamics and EV-related projects.
+            </p>
+          </div>
+
+          <aside class="hero-card">
+            <div class="hero-card-title">Quick details</div>
+            <div class="hero-card-sub">
+              B.Tech (Mechanical) · BVRIT · JNTU Hyderabad
+            </div>
+            <div class="hero-metrics">
+              <div>
+                <span>B.Tech Aggregate (till 6th sem)</span>
+                <span>69.35%</span>
+              </div>
+              <div>
+                <span>Minor Degree · AI & ML</span>
+                <span>76.95% (till 2nd sem)</span>
+              </div>
+              <div>
+                <span>Intermediate (M.P.C)</span>
+                <span>93.30%</span>
+              </div>
+            </div>
+            <div>
+              <strong>Location:</strong> Sangareddy, Telangana, India<br />
+              <strong>Phone:</strong> +91 82472 90583
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">About</h2>
+            <p class="section-subtitle">
+              Objective and areas of interest as a Mechanical Engineering student.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div>
+              <p class="about-text">
+                Aspiring and motivated Mechanical Engineering student with a
+                strong foundation in design, simulation and research, seeking to
+                build a career in core mechanical engineering. Passionate about
+                applying engineering principles, analytical thinking and
+                hands-on skills to solve real-world industrial challenges.
+              </p>
+              <p class="about-text" style="margin-top: 0.6rem">
+                Eager to contribute to innovative projects in areas such as
+                product design, vehicle dynamics and sustainable engineering
+                solutions, while continuously enhancing technical expertise and
+                professional growth.
+              </p>
+
+              <div class="about-highlights">
+                <div class="about-card">
+                  <div class="about-card-label">Focus</div>
+                  <div>CAD, FEA & Vehicle Dynamics</div>
+                </div>
+                <div class="about-card">
+                  <div class="about-card-label">Domains</div>
+                  <div>EV systems, suspension design, 3D printing</div>
+                </div>
+                <div class="about-card">
+                  <div class="about-card-label">Strengths</div>
+                  <div>Analytical thinking, hands-on build</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-meta">
+              <div class="about-meta-row">
+                <span>Current Degree</span>
+                <span>B.Tech Mechanical Engineering, BVRIT (2022–2026)</span>
+              </div>
+              <div class="about-meta-row">
+                <span>Minor Degree</span>
+                <span>AI & Machine Learning (2024–2026)</span>
+              </div>
+              <div class="about-meta-row">
+                <span>Languages</span>
+                <span>English, Hindi, Telugu, Kannada</span>
+              </div>
+              <div class="about-meta-row">
+                <span>Areas of Interest</span>
+                <span
+                  >CAD & Simulation, FEA, Suspension design, EV systems,
+                  Automation & Mechatronics</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Education</h2>
+          </div>
+
+          <table class="edu-table">
+            <thead>
+              <tr>
+                <th>Examination</th>
+                <th>Institute</th>
+                <th>Board / University</th>
+                <th>Year</th>
+                <th>Aggregate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>B.Tech (Mechanical)</td>
+                <td>B. V. Raju Institute of Technology</td>
+                <td>JNTU Hyderabad</td>
+                <td>2022–2026</td>
+                <td>69.35% (as of 6th sem)</td>
+              </tr>
+              <tr>
+                <td>Minor Degree – AI & ML</td>
+                <td>B. V. Raju Institute of Technology</td>
+                <td>JNTU Hyderabad</td>
+                <td>2024–2026</td>
+                <td>76.95% (as of 2nd sem)</td>
+              </tr>
+              <tr>
+                <td>Intermediate (M.P.C)</td>
+                <td>Resonance Junior College</td>
+                <td>TS Board of Intermediate Education</td>
+                <td>2020–2022</td>
+                <td>93.30%</td>
+              </tr>
+              <tr>
+                <td>Secondary School</td>
+                <td>M. N. R School of Excellence</td>
+                <td>CBSE</td>
+                <td>2019–2020</td>
+                <td>68.00%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Technical & Soft Skills</h2>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skills-card">
+              <h3>Design & Analysis Tools</h3>
+              <div class="skills-list">
+                <span class="chip">AutoCAD</span>
+                <span class="chip">SolidWorks</span>
+                <span class="chip">Fusion 360</span>
+                <span class="chip">ANSYS</span>
+                <span class="chip">Altair Inspire</span>
+              </div>
+            </div>
+
+            <div class="skills-card">
+              <h3>Simulation & Prototyping</h3>
+              <div class="skills-list">
+                <span class="chip">Vehicle Dynamic Simulation</span>
+                <span class="chip">Structural Analysis using FEA</span>
+                <span class="chip">3D Printing</span>
+                <span class="chip">Laser Cutting</span>
+              </div>
+            </div>
+
+            <div class="skills-card">
+              <h3>Programming & Tools</h3>
+              <div class="skills-list">
+                <span class="chip">Python (Basic)</span>
+                <span class="chip">HTML (Basic)</span>
+                <span class="chip">MS Office Suite</span>
+                <span class="chip">Advanced Excel</span>
+                <span class="chip">Canva</span>
+              </div>
+            </div>
+
+            <div class="skills-card">
+              <h3>Soft Skills</h3>
+              <div class="skills-list">
+                <span class="chip">Team Collaboration & Leadership</span>
+                <span class="chip">Analytical Thinking</span>
+                <span class="chip">Problem Solving</span>
+                <span class="chip">Adaptability</span>
+                <span class="chip">Time Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Key academic and technical projects.</p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- E-BAJA -->
+            <article class="project-card">
+              <div class="project-title-row">
+                <div class="project-title">
+                  SAE E-BAJA 2025 – All-Terrain Vehicle
+                </div>
+                <span class="project-badge">Team E-OFFROADERS</span>
+              </div>
+              <p class="project-body">
+                Part of the design and analysis team for an Electric All-Terrain
+                Vehicle for SAE E-BAJA. Worked on suspension system design,
+                simulation and structural validation.
+              </p>
+              <ul class="project-list">
+                <li>
+                  Designed and simulated suspension systems using SolidWorks and
+                  MSC Adams.
+                </li>
+                <li>
+                  Performed structural validation of suspension components in
+                  ANSYS.
+                </li>
+                <li>
+                  Progressed to Suspension Team Lead (2026), guiding design
+                  iterations, CAE analysis and integration with chassis and
+                  steering.
+                </li>
+                <li>
+                  Contributed to cost evaluation through material and
+                  manufacturing trade-off studies.
+                </li>
+              </ul>
+              <div class="project-tools">
+                <span class="badge">SolidWorks</span>
+                <span class="badge">MSC Adams</span>
+                <span class="badge">ANSYS</span>
+                <span class="badge">Vehicle Dynamics</span>
+                <span class="badge">Cost & Manufacturing Studies</span>
+              </div>
+            </article>
+
+            <!-- DRONE -->
+            <article class="project-card">
+              <div class="project-title-row">
+                <div class="project-title">
+                  Arduino-Based Drone Development
+                </div>
+                <span class="project-badge">Minor Project</span>
+              </div>
+              <p class="project-body">
+                Designed, modelled and fabricated a lightweight 3D-printed
+                quadcopter drone frame with optimized geometry, validated
+                through CAD simulations and integrated with an Arduino-based
+                control system.
+              </p>
+              <ul class="project-list">
+                <li>
+                  Created and refined drone frame geometry in Fusion 360 with
+                  focus on weight and stiffness.
+                </li>
+                <li>
+                  Used CAD simulations to check structural behaviour and design
+                  feasibility.
+                </li>
+                <li>
+                  3D-printed the frame and assembled motors, electronics and
+                  propellers.
+                </li>
+                <li>
+                  Implemented an Arduino-based control setup for initial flight
+                  testing and tuning.
+                </li>
+              </ul>
+              <div class="project-tools">
+                <span class="badge">Fusion 360</span>
+                <span class="badge">3D Printing</span>
+                <span class="badge">Arduino</span>
+                <span class="badge">CAD Simulation</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS & INTERESTS -->
+      <section>
+        <div class="container">
+          <div class="two-col">
+            <div class="list-card">
+              <div class="list-title">Certifications & Experience</div>
+              <ul>
+                <li>
+                  IEOM review paper (2024) – “Jigs and Fixture in Manufacturing”,
+                  submitted to the International Conference on Industrial
+                  Engineering and Operations Management (under review).
+                </li>
+                <li>
+                  2-week hands-on training in advanced 3D CAD modelling, design
+                  optimization and generative design using Autodesk Fusion 360.
+                </li>
+                <li>
+                  Indian Pro-Kart Championship (2023), Student Marshal – Assisted
+                  in managing the endurance racing event, ensuring safety
+                  compliance and smooth pit operations.
+                </li>
+              </ul>
+            </div>
+
+            <div class="list-card">
+              <div class="list-title">Areas of Interest</div>
+              <ul>
+                <li>Computer-Aided Design (CAD) and Simulation</li>
+                <li>Finite Element Analysis (FEA) and Structural Optimization</li>
+                <li>Vehicle Dynamics and Suspension System Design</li>
+                <li>Electric and Hybrid Vehicle Systems</li>
+                <li>
+                  Automation and Mechatronic Integration in Automotive Systems
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOWNLOADS & GALLERY -->
+      <section id="downloads">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Downloads & Project Files</h2>
+            <p class="section-subtitle">
+              Central place for resume and original project files stored in
+              Google Drive.
+            </p>
+          </div>
+
+          <div class="two-col">
+            <div class="download-card">
+              <div class="list-title">Download Links</div>
+              <ul class="download-list">
+                <li>
+                  <span>Resume:</span>
+                  <a
+                    href="/mnt/data/22211A0349_SIDDARAMESHWAR_CHERAL.pdf"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    View resume (PDF)
+                  </a>
+                </li>
+                <li>
+                  <span>E-BAJA Files:</span>
+                  <a
+                    href="https://drive.google.com/drive/folders/13gDN5fp_glLfOuiCyLZOmcivCVzzRtgm?usp=sharing"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    View BAJA CAD, FEA reports and documentation
+                  </a>
+                </li>
+                <li>
+                  <span>Drone Files:</span>
+                  <a
+                    href="https://drive.google.com/drive/folders/1ESrl_Lx8ruP_GmTJOuwhv51i2wQN89LJ?usp=sharing"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    View drone CAD models, code and test data
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="download-card">
+              <div class="list-title">Project Gallery</div>
+              <p style="font-size: 0.85rem; color: var(--text-muted)">
+                Add photos and CAD renders of your E-BAJA suspension, ATV
+                assembly and drone frame here. Create an
+                <code>images</code> folder in this repository and update the
+                image paths.
+              </p>
+
+              <div class="gallery-grid">
+                <!-- Replace these placeholders with real images -->
+                <div class="gallery-placeholder">
+                  E-BAJA suspension<br /><br />
+                  <code
+                    >&lt;img src="images/baja-suspension.jpg"
+                    alt="E-BAJA Suspension"&gt;</code
+                  >
+                </div>
+                <div class="gallery-placeholder">
+                  ATV / chassis view<br /><br />
+                  <code
+                    >&lt;img src="images/baja-atv.jpg"
+                    alt="Electric ATV"&gt;</code
+                  >
+                </div>
+                <div class="gallery-placeholder">
+                  Drone frame<br /><br />
+                  <code
+                    >&lt;img src="images/drone-frame.jpg"
+                    alt="Drone Frame"&gt;</code
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">
+              Reach out for internships, projects or collaborations in design,
+              simulation, EV development or vehicle dynamics.
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <a href="mailto:cheralsiddarameshwar@gmail.com">
+                cheralsiddarameshwar@gmail.com
+              </a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Phone</span>
+              <span>+91 82472 90583</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/siddarameshwar-cheral"
+                target="_blank"
+                rel="noopener"
+              >
+                linkedin.com/in/siddarameshwar-cheral
+              </a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">GitHub</span>
+              <a
+                href="https://github.com/sidducheral"
+                target="_blank"
+                rel="noopener"
+              >
+                github.com/sidducheral
+              </a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Location</span>
+              <span>Sangareddy, Telangana, India</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Siddarameshwar Cheral</span>
+        <span>Portfolio built with HTML &amp; CSS · Hosted on GitHub Pages</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
